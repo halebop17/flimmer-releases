@@ -2,5 +2,17 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Flimmer</title>
+    <item>
+      <title>Flimmer 1.0.0</title>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/halebop17/flimmer-releases/releases/tag/v1.0.0</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/halebop17/flimmer-releases/releases/download/v1.0.0/Flimmer-1.0.0.dmg"
+                 length="55758518"
+                 type="application/octet-stream"
+                 sparkle:edSignature="NXRTN9fu8H7kOj3vtm0KgfRgZwGMld5LACAEuMrIvJUDsEyRXi27o6GHRfC6OBuS8NOvj6Y4xcrNlzo66U1JAQ==" />
+    </item>
   </channel>
 </rss>

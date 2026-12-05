@@ -10,4 +10,4 @@ Flimmer is a media library and player for the Mac. Point it at the folders and d
 
 This repository is for releases only. Download the latest version from [Releases](../../releases). It also hosts the update feed the app uses to find new versions. The source code is not public, and issues and pull requests aren't monitored here.
 
-Requires macOS 14 or later.
+Requires macOS 15 or later.
