@@ -3,6 +3,18 @@
   <channel>
     <title>Flimmer</title>
     <item>
+      <title>Flimmer 1.1.0</title>
+      <pubDate>Sat, 05 Dec 2026 16:40:00 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/halebop17/flimmer-releases/releases/tag/v1.1.0</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/halebop17/flimmer-releases/releases/download/v1.1.0/Flimmer-1.1.0.dmg"
+                 length="56422258"
+                 type="application/octet-stream"
+                 sparkle:edSignature="ndmMfYlz+C28CxWnkImavByJi8PJOumcdQWW7dsIBFbkHalrK5rl1MZOtaXrSuyp0CFl1/LScHloEjsB9DxkDQ==" />
+    </item>
+    <item>
       <title>Flimmer 1.0.1</title>
       <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
       <sparkle:version>12</sparkle:version>
